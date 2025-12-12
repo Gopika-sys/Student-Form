@@ -7,7 +7,7 @@ const Home = () => {
   return (
     <div className="Home">
       <h1>Home Page</h1>
-      <h2>Products Available</h2>
+      <h2>Student Data Available</h2>
 
       <table className="product-table">
         <thead>
@@ -15,7 +15,7 @@ const Home = () => {
             <th>Name</th>
             <th>Age</th>
             <th>Email</th>
-            <th>College</th>
+            <th>CollegeName</th>
             <th>Action</th>
           </tr>
         </thead>
@@ -26,7 +26,7 @@ const Home = () => {
               <td>{item.name}</td>
               <td>{item.age}</td>
               <td>{item.email}</td>
-              <td>{item.college}</td>
+              <td>{item.collegeName}</td>
               <td>{item.action}</td>
 
               <td>

@@ -29,7 +29,7 @@ const Student = () => {
               <td>
                 <button
                   className="view-btn"
-                  onClick={() => navigate(`/student/${student.id}`)}
+                  onClick={() => navigate("/student")}
                 >
                   View
                 </button>
