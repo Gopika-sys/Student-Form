@@ -1,20 +1,5 @@
 import { useOutletContext, useNavigate } from "react-router-dom";
 import "../Styles/Student.css";
-
-import React from "react";
-import ReactDOM from "react-dom/client";
-import App from "../App";
-
-
-const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(
-  <React.StrictMode>
-    <App />
-    <Student />
-  </React.StrictMode>
-);
-
-
 const Student = () => {
   const { data } = useOutletContext();  
   const navigate = useNavigate();
