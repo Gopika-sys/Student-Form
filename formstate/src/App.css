@@ -1,0 +1,50 @@
+/*.header{
+  display: flex;
+  border-bottom: 1px solid black;
+  padding:10px 30px;
+  justify-content: space-between;
+  align-items: center;
+}
+.header img{
+  width: 40px;
+  height: 20px;
+}
+.links{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 20%;
+  gap: 25px;
+}
+.links a{
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+
+}
+.links .active{
+  color: olive;
+  font-size: 30px;
+}*/
+
+.App {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #007bff;
+}
